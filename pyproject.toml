@@ -1,0 +1,13 @@
+[project]
+name = "wiki-agent"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=2.5.14",
+    "liteparse>=1.2.1",
+    "openai>=2.30.0",
+    "python-dotenv>=1.2.2",
+    "ripgrepy>=2.2.0",
+    "watchdog>=6.0.0",
+]

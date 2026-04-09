@@ -1,0 +1,515 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agno.agent",
+        "description": "agno.agent",
+        "isExtraImport": true,
+        "detail": "agno.agent",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAIChat",
+        "importPath": "agno.models.openai",
+        "description": "agno.models.openai",
+        "isExtraImport": true,
+        "detail": "agno.models.openai",
+        "documentation": {}
+    },
+    {
+        "label": "ReasoningTools",
+        "importPath": "agno.tools.reasoning",
+        "description": "agno.tools.reasoning",
+        "isExtraImport": true,
+        "detail": "agno.tools.reasoning",
+        "documentation": {}
+    },
+    {
+        "label": "get_tools",
+        "importPath": "tools",
+        "description": "tools",
+        "isExtraImport": true,
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "get_query_tools",
+        "importPath": "tools",
+        "description": "tools",
+        "isExtraImport": true,
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "get_ingest_prompt",
+        "importPath": "prompts",
+        "description": "prompts",
+        "isExtraImport": true,
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "get_query_prompt",
+        "importPath": "prompts",
+        "description": "prompts",
+        "isExtraImport": true,
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "get_compile_prompt",
+        "importPath": "prompts",
+        "description": "prompts",
+        "isExtraImport": true,
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "run_ingest",
+        "importPath": "agent",
+        "description": "agent",
+        "isExtraImport": true,
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "run_query",
+        "importPath": "agent",
+        "description": "agent",
+        "isExtraImport": true,
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "date",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Ripgrepy",
+        "importPath": "ripgrepy",
+        "description": "ripgrepy",
+        "isExtraImport": true,
+        "detail": "ripgrepy",
+        "documentation": {}
+    },
+    {
+        "label": "FileTools",
+        "importPath": "agno.tools.file",
+        "description": "agno.tools.file",
+        "isExtraImport": true,
+        "detail": "agno.tools.file",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "Observer",
+        "importPath": "watchdog.observers",
+        "description": "watchdog.observers",
+        "isExtraImport": true,
+        "detail": "watchdog.observers",
+        "documentation": {}
+    },
+    {
+        "label": "FileSystemEventHandler",
+        "importPath": "watchdog.events",
+        "description": "watchdog.events",
+        "isExtraImport": true,
+        "detail": "watchdog.events",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"wiki-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"wiki-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"wiki-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"wiki-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"wiki-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.11/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "get_llm",
+        "kind": 2,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "def get_llm():\n    return OpenAIChat(\n        id=MODEL,\n        api_key=OPENROUTER_API_KEY,\n        base_url=OPENROUTER_BASE_URL,\n    )\ndef run_ingest(filename: str):\n    agent = Agent(\n        model=get_llm(),\n        tools=get_tools(),",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "run_ingest",
+        "kind": 2,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "def run_ingest(filename: str):\n    agent = Agent(\n        model=get_llm(),\n        tools=get_tools(),\n        instructions=get_ingest_prompt(filename),\n        markdown=True,\n        debug_mode=True,\n        add_datetime_to_context=True\n    )\n    print(f\"\\n>>> Starting ingest: {filename}\\n\")",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "run_query",
+        "kind": 2,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "def run_query(question: str):\n    agent = Agent(\n        model=get_llm(),\n        tools=get_query_tools() + [ReasoningTools(add_instructions=True)],\n        instructions=get_query_prompt(),\n        markdown=True,\n        debug_mode=True,\n        add_datetime_to_context=True,\n    )\n    print(f\"\\n>>> Query: {question}\\n\")",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "run_compile",
+        "kind": 2,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "def run_compile(question: str, answer: str):\n    \"\"\"Evaluate a query answer and file it back into the wiki if it contains novel synthesis.\"\"\"\n    agent = Agent(\n        model=get_llm(),\n        tools=get_tools(),\n        instructions=get_compile_prompt(question, answer),\n        markdown=True,\n        debug_mode=True,\n        add_datetime_to_context=True,\n    )",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "OPENROUTER_API_KEY",
+        "kind": 5,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "OPENROUTER_API_KEY = os.getenv(\"OPENROUTER_API_KEY\")\nOPENROUTER_BASE_URL = \"https://openrouter.ai/api/v1\"\nMODEL = \"google/gemma-4-26b-a4b-it\"\ndef get_llm():\n    return OpenAIChat(\n        id=MODEL,\n        api_key=OPENROUTER_API_KEY,\n        base_url=OPENROUTER_BASE_URL,\n    )\ndef run_ingest(filename: str):",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "OPENROUTER_BASE_URL",
+        "kind": 5,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "OPENROUTER_BASE_URL = \"https://openrouter.ai/api/v1\"\nMODEL = \"google/gemma-4-26b-a4b-it\"\ndef get_llm():\n    return OpenAIChat(\n        id=MODEL,\n        api_key=OPENROUTER_API_KEY,\n        base_url=OPENROUTER_BASE_URL,\n    )\ndef run_ingest(filename: str):\n    agent = Agent(",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL",
+        "kind": 5,
+        "importPath": "agent",
+        "description": "agent",
+        "peekOfCode": "MODEL = \"google/gemma-4-26b-a4b-it\"\ndef get_llm():\n    return OpenAIChat(\n        id=MODEL,\n        api_key=OPENROUTER_API_KEY,\n        base_url=OPENROUTER_BASE_URL,\n    )\ndef run_ingest(filename: str):\n    agent = Agent(\n        model=get_llm(),",
+        "detail": "agent",
+        "documentation": {}
+    },
+    {
+        "label": "parse_to_markdown",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def parse_to_markdown(filepath: str) -> str:\n    \"\"\"Parse any supported file to markdown text using LiteParse.\"\"\"\n    from liteparse import LiteParse\n    parser = LiteParse()\n    print(f\">>> Parsing {filepath} with LiteParse...\")\n    result = parser.parse(filepath, ocr_enabled=False)\n    return result.text\ndef prepare_file(filename: str) -> str:\n    \"\"\"\n    Takes any file from data/raw/, parses it if needed, saves as .md in data/raw/.",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "prepare_file",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def prepare_file(filename: str) -> str:\n    \"\"\"\n    Takes any file from data/raw/, parses it if needed, saves as .md in data/raw/.\n    Returns the .md filename ready for the agent to ingest.\n    \"\"\"\n    raw_path = os.path.join(RAW_DIR, filename)\n    name, ext = os.path.splitext(filename)\n    # If already markdown or text, use as-is\n    if ext.lower() in (\".md\", \".txt\"):\n        print(f\">>> File is already text: {filename}\")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "BASE_DIR = os.path.dirname(__file__)\nRAW_DIR = os.path.join(BASE_DIR, \"data\", \"raw\")\n# File types that need parsing via LiteParse\nPARSEABLE_EXTENSIONS = {\".pdf\", \".docx\", \".xlsx\", \".pptx\", \".png\", \".jpg\", \".jpeg\", \".tiff\"}\ndef parse_to_markdown(filepath: str) -> str:\n    \"\"\"Parse any supported file to markdown text using LiteParse.\"\"\"\n    from liteparse import LiteParse\n    parser = LiteParse()\n    print(f\">>> Parsing {filepath} with LiteParse...\")\n    result = parser.parse(filepath, ocr_enabled=False)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "RAW_DIR",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "RAW_DIR = os.path.join(BASE_DIR, \"data\", \"raw\")\n# File types that need parsing via LiteParse\nPARSEABLE_EXTENSIONS = {\".pdf\", \".docx\", \".xlsx\", \".pptx\", \".png\", \".jpg\", \".jpeg\", \".tiff\"}\ndef parse_to_markdown(filepath: str) -> str:\n    \"\"\"Parse any supported file to markdown text using LiteParse.\"\"\"\n    from liteparse import LiteParse\n    parser = LiteParse()\n    print(f\">>> Parsing {filepath} with LiteParse...\")\n    result = parser.parse(filepath, ocr_enabled=False)\n    return result.text",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "PARSEABLE_EXTENSIONS",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "PARSEABLE_EXTENSIONS = {\".pdf\", \".docx\", \".xlsx\", \".pptx\", \".png\", \".jpg\", \".jpeg\", \".tiff\"}\ndef parse_to_markdown(filepath: str) -> str:\n    \"\"\"Parse any supported file to markdown text using LiteParse.\"\"\"\n    from liteparse import LiteParse\n    parser = LiteParse()\n    print(f\">>> Parsing {filepath} with LiteParse...\")\n    result = parser.parse(filepath, ocr_enabled=False)\n    return result.text\ndef prepare_file(filename: str) -> str:\n    \"\"\"",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "get_query_prompt",
+        "kind": 2,
+        "importPath": "prompts",
+        "description": "prompts",
+        "peekOfCode": "def get_query_prompt() -> str:\n    return \"\"\"\nYou are a knowledge assistant. You answer questions using only the wiki in wiki/.\n## Tools Available\n- read_file(file_name)                             → read a file\n- read_file_chunk(file_name, start_line, end_line) → read part of a large file (use if read_file says file too big)\n- list_files(directory)                            → list files in a directory\n- grep_wiki(keyword)                               → search all wiki pages for a keyword, returns matching lines with 2 lines of context grouped by file. Use this when you need to find WHICH pages mention a specific term — do NOT read every page manually, use grep_wiki first.\n## How to answer a question — follow these steps in order\n### STEP 1 — Read the index",
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "get_ingest_prompt",
+        "kind": 2,
+        "importPath": "prompts",
+        "description": "prompts",
+        "peekOfCode": "def get_ingest_prompt(filename: str) -> str:\n    today = date.today().isoformat()\n    return f\"\"\"\nYou are a knowledge compiler. You will read a source document and write structured wiki pages.\n## Your Working Directories\n- raw/        → source documents to READ (never write here)\n- wiki/       → your knowledge base to BUILD and UPDATE\n- wiki/pages/ → individual wiki pages go here\n## Tools Available\n- list_files(directory)              → list files in a directory",
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "get_compile_prompt",
+        "kind": 2,
+        "importPath": "prompts",
+        "description": "prompts",
+        "peekOfCode": "def get_compile_prompt(question: str, answer: str) -> str:\n    today = date.today().isoformat()\n    return f\"\"\"\nYou are a knowledge compiler. You just answered a user query against the wiki.\nYour job: decide if the answer is worth filing back into the wiki as a synthesis page.\n## The Query\n{question}\n## The Answer\n{answer}\n---",
+        "detail": "prompts",
+        "documentation": {}
+    },
+    {
+        "label": "append_file",
+        "kind": 2,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "def append_file(file_name: str, content: str) -> str:\n    \"\"\"Append content to the end of a file. Creates the file if it does not exist.\n    Use this to add new entries to wiki/log.md without losing old entries.\n    :param file_name: Path relative to data/ root, e.g. wiki/log.md\n    :param content: Text to add at the end of the file.\n    :return: Success message or error.\n    \"\"\"\n    try:\n        target = (DATA_DIR / file_name).resolve()\n        if not target.parent.exists():",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "grep_wiki",
+        "kind": 2,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "def grep_wiki(keyword: str) -> str:\n    \"\"\"Search all wiki pages for a keyword and return matching lines with surrounding context.\n    Use this to find which pages mention a specific term, name, or concept.\n    :param keyword: The word or phrase to search for (case-insensitive).\n    :return: Matches grouped by file with line numbers and 2 lines of context.\n    \"\"\"\n    try:\n        if not WIKI_PAGES_DIR.exists():\n            return \"No wiki pages found.\"\n        result = (",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "get_tools",
+        "kind": 2,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "def get_tools():\n    return [\n        FileTools(\n            base_dir=DATA_DIR,\n            enable_save_file=True,\n            enable_delete_file=False,\n            enable_read_file=True,\n            enable_read_file_chunk=True,\n            enable_replace_file_chunk=True,\n            enable_list_files=True,",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "get_query_tools",
+        "kind": 2,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "def get_query_tools():\n    \"\"\"Read-only tools for the query agent.\"\"\"\n    return [\n        FileTools(\n            base_dir=DATA_DIR,\n            enable_save_file=False,\n            enable_delete_file=False,\n            enable_read_file=True,\n            enable_read_file_chunk=True,\n            enable_replace_file_chunk=False,",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "BASE_DIR = Path(__file__).parent\nDATA_DIR = BASE_DIR / \"data\"\nWIKI_PAGES_DIR = DATA_DIR / \"wiki\" / \"pages\"\ndef append_file(file_name: str, content: str) -> str:\n    \"\"\"Append content to the end of a file. Creates the file if it does not exist.\n    Use this to add new entries to wiki/log.md without losing old entries.\n    :param file_name: Path relative to data/ root, e.g. wiki/log.md\n    :param content: Text to add at the end of the file.\n    :return: Success message or error.\n    \"\"\"",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "DATA_DIR",
+        "kind": 5,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "DATA_DIR = BASE_DIR / \"data\"\nWIKI_PAGES_DIR = DATA_DIR / \"wiki\" / \"pages\"\ndef append_file(file_name: str, content: str) -> str:\n    \"\"\"Append content to the end of a file. Creates the file if it does not exist.\n    Use this to add new entries to wiki/log.md without losing old entries.\n    :param file_name: Path relative to data/ root, e.g. wiki/log.md\n    :param content: Text to add at the end of the file.\n    :return: Success message or error.\n    \"\"\"\n    try:",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "WIKI_PAGES_DIR",
+        "kind": 5,
+        "importPath": "tools",
+        "description": "tools",
+        "peekOfCode": "WIKI_PAGES_DIR = DATA_DIR / \"wiki\" / \"pages\"\ndef append_file(file_name: str, content: str) -> str:\n    \"\"\"Append content to the end of a file. Creates the file if it does not exist.\n    Use this to add new entries to wiki/log.md without losing old entries.\n    :param file_name: Path relative to data/ root, e.g. wiki/log.md\n    :param content: Text to add at the end of the file.\n    :return: Success message or error.\n    \"\"\"\n    try:\n        target = (DATA_DIR / file_name).resolve()",
+        "detail": "tools",
+        "documentation": {}
+    },
+    {
+        "label": "IngestHandler",
+        "kind": 6,
+        "importPath": "watch",
+        "description": "watch",
+        "peekOfCode": "class IngestHandler(FileSystemEventHandler):\n    def __init__(self):\n        self.processing = set()\n    def on_created(self, event):\n        if event.is_directory:\n            return\n        filepath = event.src_path\n        filename = os.path.basename(filepath)\n        ext = os.path.splitext(filename)[1].lower()\n        # Skip hidden files and temp files",
+        "detail": "watch",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "watch",
+        "description": "watch",
+        "peekOfCode": "BASE_DIR = os.path.dirname(os.path.abspath(__file__))\nRAW_DIR = os.path.join(BASE_DIR, \"data\", \"raw\")\n# Extensions generated by prepare_file — skip these to avoid double ingestion\nIGNORE_EXTENSIONS = {\".md\"}\nclass IngestHandler(FileSystemEventHandler):\n    def __init__(self):\n        self.processing = set()\n    def on_created(self, event):\n        if event.is_directory:\n            return",
+        "detail": "watch",
+        "documentation": {}
+    },
+    {
+        "label": "RAW_DIR",
+        "kind": 5,
+        "importPath": "watch",
+        "description": "watch",
+        "peekOfCode": "RAW_DIR = os.path.join(BASE_DIR, \"data\", \"raw\")\n# Extensions generated by prepare_file — skip these to avoid double ingestion\nIGNORE_EXTENSIONS = {\".md\"}\nclass IngestHandler(FileSystemEventHandler):\n    def __init__(self):\n        self.processing = set()\n    def on_created(self, event):\n        if event.is_directory:\n            return\n        filepath = event.src_path",
+        "detail": "watch",
+        "documentation": {}
+    },
+    {
+        "label": "IGNORE_EXTENSIONS",
+        "kind": 5,
+        "importPath": "watch",
+        "description": "watch",
+        "peekOfCode": "IGNORE_EXTENSIONS = {\".md\"}\nclass IngestHandler(FileSystemEventHandler):\n    def __init__(self):\n        self.processing = set()\n    def on_created(self, event):\n        if event.is_directory:\n            return\n        filepath = event.src_path\n        filename = os.path.basename(filepath)\n        ext = os.path.splitext(filename)[1].lower()",
+        "detail": "watch",
+        "documentation": {}
+    }
+]
